@@ -1,14 +1,14 @@
 ---
-title: "블로그 마스코트 잉잉 - AI로 3D 모델 만들어보기"
+title: "블로그 마스코트 잉잉 - AI로 3D 모델 만들어보기 1탄"
 date: 2026-10-14 08:40:00 +0900
-description: "GPT Sol과 Astra에게 블렌더 모델을 만들어달라고 요청했다."
+description: "AI로 블로그 마스코트 잉잉 3D 모델을 세 차례 만들어 본 기록."
+series: 잉잉이 AI 3D 모델링
+series_title: "1탄. GPT Sol과 Astra로 모델링하기"
 categories: [게임 제작 공부, 3D 모델링]
-tags: [유니티, 3D 모델링, 블렌더, Astra]
-image:
-  path: /assets/img/3dmodel/inging-v1-front.png
-  width: 700
-  height: 700
+tags: [유니티, 3D 모델링, 블렌더, Astra, GPT]
 ---
+
+{% include series.html %}
 
 ## 첫 번째 모델링 with Sol
 {:.briefing-heading}
