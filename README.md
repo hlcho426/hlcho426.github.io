@@ -65,6 +65,7 @@ tags: [유니티, 프로토타입]
 
 - 한 줄만 내리기: 문장 끝에 `<br>`
 - 문단 나누기: 빈 줄 하나
+- 사진은 올리기 전에 `py tools/shrink_images.py <사진 폴더나 파일> --delete-original`로 줄인다. 가로 2400px 이하 WebP로 바뀌고 투명한 부분은 그대로 남는다(한 장 16MB → 0.4MB 안팎). 본문에는 `.webp` 이름으로 넣는다. 블로그 전체가 1GB를 넘으면 배포가 실패하니 원본 PNG·JPG는 커밋하지 않는다. 처음 한 번은 `py -m pip install --user pillow`가 필요하다.
 - 글 제목에는 카테고리 접두어를 붙이지 않고 구체적인 내용만 쓴다. 카테고리는 `categories` 메타데이터로 표시한다. 정기 브리핑 PR 제목에는 검토 편의를 위해 카테고리 이름을 남긴다.
 
 ### 아직 안 올릴 글 (초안)
@@ -111,3 +112,4 @@ Codex 앱의 로컬 예약 작업으로 업계 뉴스·개발 도구 데일리�
 | `_config.yml` | 방문 통계 GoatCounter(`analytics.goatcounter.id`). 통계는 <https://hlcho426.goatcounter.com>에서 나만 본다. 글마다 조회수 표시(`pageviews.provider`)는 꺼 둠. PR 미리보기(`.github/workflows/pr-preview.yml`)에서는 통계 자체를 끈다 |
 | `_data/contact.yml` | 사이드바 아래 아이콘 (트위터 숨김) |
 | `_tabs/about.md` | 정보 페이지 |
+| `tools/shrink_images.py` | 올릴 사진을 WebP로 줄이는 스크립트 (위 "글 쓰는 법" 참고) |
