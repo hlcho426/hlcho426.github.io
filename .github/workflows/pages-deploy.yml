@@ -12,6 +12,10 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+  # 예약 발행: 매일 20:05(한국 시간)에 다시 빌드해서 date가 20:00인 글을 올린다
+  schedule:
+    - cron: "5 11 * * *" # UTC 11:05 = KST 20:05
+
 permissions:
   contents: read
   pages: write
